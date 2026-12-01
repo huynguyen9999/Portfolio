@@ -30,6 +30,10 @@ test("homepage exposes work, contact, and a working résumé", async ({
   await expect(
     autodesk.getByRole("heading", { name: "Design & Make Ambassador" }),
   ).toBeVisible();
+  await expect(autodesk.locator(".leadership-mark img")).toHaveAttribute(
+    "src",
+    /autodesk/,
+  );
   await expect(autodesk.locator(".leadership-highlights li")).toHaveText([
     "Selected as 1 of 2 students to launch Autodesk’s presence at UCSB.",
     "Reached 100+ students through 4+ talks across engineering, business, and design organizations.",

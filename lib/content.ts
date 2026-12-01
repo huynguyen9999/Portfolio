@@ -302,6 +302,7 @@ export const leadership: {
     role: "Design & Make Ambassador",
     period: "Feb 2026 – Present",
     mark: "AD",
+    logo: "/logos/autodesk.png",
     highlights: [
       "Selected as 1 of 2 students to launch Autodesk’s presence at UCSB.",
       "Reached 100+ students through 4+ talks across engineering, business, and design organizations.",

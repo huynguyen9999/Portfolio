@@ -23,9 +23,9 @@ export function LeadershipSection() {
                   <Image
                     src={entry.logo}
                     alt=""
-                    width={62}
+                    width={entry.logo.includes("autodesk") ? 336 : 62}
                     height={62}
-                    sizes="62px"
+                    sizes={entry.logo.includes("autodesk") ? "168px" : "62px"}
                   />
                 ) : (
                   entry.mark

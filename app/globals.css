@@ -1251,6 +1251,17 @@ svg {
   border-radius: inherit;
   object-fit: contain;
 }
+.leadership-mark:has(img[src*="autodesk"]) {
+  width: 168px;
+  height: 40px;
+  border-radius: 0;
+  background: transparent;
+}
+.leadership-mark:has(img[src*="autodesk"]) img {
+  border-radius: 0;
+  object-fit: contain;
+  object-position: left center;
+}
 .leadership-details h3 {
   max-width: 560px;
   font-family: "Newsreader Variable", Georgia, serif;
@@ -1777,6 +1788,14 @@ svg {
     height: 54px;
     border-radius: 12px;
     font-size: 19px;
+  }
+  .leadership-mark:has(img[src*="autodesk"]) {
+    width: min(148px, 52%);
+    height: auto;
+    aspect-ratio: 620 / 114;
+  }
+  .leadership-identity:has(img[src*="autodesk"]) .leadership-period {
+    max-width: 8.6em;
   }
   .leadership-period {
     margin-top: 0;
