@@ -57,6 +57,9 @@ test("homepage exposes work, contact, and a working résumé", async ({
   await expect(
     ascend.getByRole("heading", { name: "VP of Professional Development" }),
   ).toBeVisible();
+  await expect(ascend.locator(".leadership-period")).toHaveText(
+    "Sep 2026 – Present",
+  );
   await expect(ascend.locator(".leadership-highlights li")).toHaveCount(2);
   await expect(ascend.locator(".leadership-tags li")).toHaveText([
     "Career Development",

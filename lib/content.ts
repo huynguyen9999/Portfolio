@@ -323,7 +323,7 @@ export const leadership: {
   {
     organization: "Ascend at UCSB",
     role: "VP of Professional Development",
-    period: "Present",
+    period: "Sep 2026 – Present",
     mark: "A",
     logo: "/logos/ascend-ucsb.png",
     highlights: [
