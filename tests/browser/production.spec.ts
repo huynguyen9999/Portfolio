@@ -261,7 +261,7 @@ test("project details and separate live evidence remain accessible", async ({
     };
   });
   expect(leadershipLayout.cardColumns).toEqual(
-    Array(2).fill(width <= 640 ? 1 : 2),
+    Array(3).fill(width <= 640 ? 1 : 2),
   );
   expect(leadershipLayout.fits).toBe(true);
   expect(leadershipLayout.cardsFit).toBe(true);

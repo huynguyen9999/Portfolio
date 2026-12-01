@@ -63,7 +63,19 @@ test("project content supports unique static routes and complete breakdowns", ()
 });
 
 test("leadership content describes each community role with reusable details", () => {
+  assert.equal(leadership.length, 3);
   assert.deepEqual(leadership[0], {
+    organization: "Autodesk × UCSB",
+    role: "Design & Make Ambassador",
+    period: "Feb 2026 – Present",
+    mark: "AD",
+    highlights: [
+      "Selected as 1 of 2 students to launch Autodesk’s presence at UCSB.",
+      "Reached 100+ students through 4+ talks across engineering, business, and design organizations.",
+    ],
+    tags: ["Campus Launch", "Speaking", "Community"],
+  });
+  assert.deepEqual(leadership[1], {
     organization: "UCSB Sigma Eta Pi",
     role: "Vice President & Co-Founder",
     period: "Nov 2025 – Present",
@@ -74,7 +86,7 @@ test("leadership content describes each community role with reusable details", (
     ],
     tags: ["Leadership", "Community", "Entrepreneurship"],
   });
-  assert.deepEqual(leadership[1], {
+  assert.deepEqual(leadership[2], {
     organization: "Ascend at UCSB",
     role: "VP of Professional Development",
     period: "Present",

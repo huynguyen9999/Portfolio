@@ -23,7 +23,22 @@ test("homepage exposes work, contact, and a working résumé", async ({
     leadership.getByRole("heading", { name: "Leadership & community" }),
   ).toBeVisible();
   const leadershipCards = leadership.locator(".leadership-card");
-  await expect(leadershipCards).toHaveCount(2);
+  await expect(leadershipCards).toHaveCount(3);
+  const autodesk = leadershipCards.filter({ hasText: "Autodesk × UCSB" });
+  await expect(autodesk).toHaveCount(1);
+  await expect(leadershipCards.first()).toContainText("Autodesk × UCSB");
+  await expect(
+    autodesk.getByRole("heading", { name: "Design & Make Ambassador" }),
+  ).toBeVisible();
+  await expect(autodesk.locator(".leadership-highlights li")).toHaveText([
+    "Selected as 1 of 2 students to launch Autodesk’s presence at UCSB.",
+    "Reached 100+ students through 4+ talks across engineering, business, and design organizations.",
+  ]);
+  await expect(autodesk.locator(".leadership-tags li")).toHaveText([
+    "Campus Launch",
+    "Speaking",
+    "Community",
+  ]);
   const sigmaEtaPi = leadershipCards.filter({ hasText: "UCSB Sigma Eta Pi" });
   await expect(
     sigmaEtaPi.getByRole("heading", { name: "Vice President & Co-Founder" }),

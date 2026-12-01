@@ -298,6 +298,17 @@ export const leadership: {
   tags: string[];
 }[] = [
   {
+    organization: "Autodesk × UCSB",
+    role: "Design & Make Ambassador",
+    period: "Feb 2026 – Present",
+    mark: "AD",
+    highlights: [
+      "Selected as 1 of 2 students to launch Autodesk’s presence at UCSB.",
+      "Reached 100+ students through 4+ talks across engineering, business, and design organizations.",
+    ],
+    tags: ["Campus Launch", "Speaking", "Community"],
+  },
+  {
     organization: "UCSB Sigma Eta Pi",
     role: "Vice President & Co-Founder",
     period: "Nov 2025 – Present",
